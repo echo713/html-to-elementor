@@ -100,7 +100,7 @@ python <skill目录>/scripts/build_copy_page.py --elements D:/jw/lib/temp/<任�
 - 用户未指定字体时，核对文字组件的字体家族保持默认，且字号、字重、行高和字间距没有因此丢失。
 - 有表格时，核对其使用独立 HTML 元素、单元格及合并关系完整；HTML 代码区没有 `<style>` 或内联 `style`，表格 CSS 完整写入同一元素的 `settings.custom_css` 并以 `selector` 限定作用域；手机端宽表格可横向滚动且不会撑宽页面。
 - 有 Tab 时，核对使用 Elementor 原生 Tabs、标签与内容数量及索引对应关系正确、默认激活项和响应式设置保留；手写 CSS 完整放在同一 Tabs 组件的 `settings.custom_css`，使用 `selector` 限定作用域且未强制字体家族；只有实际粘贴并操作后才能声称切换功能已验证。
-- 有 Accordion 时，核对原生组件、标题与内容的数量和顺序、默认展开状态、展开数量及动画时长；补充 CSS 写在同一 Accordion 的 `settings.custom_css`，并验证开合与重复切换。目标编辑器尚未操作验证时明确说明。
+- 有 Accordion 时，核对原生组件、标题与内容的数量和顺序、默认展开状态、展开数量及动画时长；补充 CSS 写在同一 Accordion 的 `settings.custom_css`，并验证开合与重复切换。按[原生 Accordion 参考](references/native-accordion.md)另查独立编号、多行标题对齐、正文子容器的实际间距及展开符号，不能以复制或交互通过代替视觉核对。目标编辑器尚未操作验证时明确说明。
 - 有图片时，核对图片地址来自用户提供的资料；缺图时已弹出对话输入框并收到用户答复（工具不可用时采用普通对话），仅对用户选择“否，留空”或明确要求留空的位置留空；未混入示例图、旧媒体 ID 或本地路径，且没有通过 MCP 或其他方式到 WordPress 查找图片。
 - 可用浏览器时检查复制按钮及剪贴板 JSON。视觉预览须区分本地近似预览和 Elementor 实际渲染；只有实际粘贴并查看才能声称 Elementor 显示已验证。不要为验证擅自发布网站。
 - 简洁交付 HTML 链接，并提示：打开文件 → 点击复制 → Elementor 空白处右键“从其他网站粘贴” → 按 Ctrl+V。本地文件若在应用内预览无法复制，使用 Chrome/Edge 打开或使用页面内手动复制区。
